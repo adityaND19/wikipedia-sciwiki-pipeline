@@ -1,0 +1,19 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment and bytecode
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local data and archives
+data/
+*.zip
+
+# Operating system / IDE files
+.DS_Store
+.idea/
+.vscode/
